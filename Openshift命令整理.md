@@ -17,3 +17,25 @@ LAST SEEN   FIRST SEEN   COUNT     NAME                                       KI
    FetchedCatalog         service-catalog-controller-manager   Successfully fetched catalog entries from broker.8m          2h           558       test-nfs.154582ec8b5fdb56                  PersistentVolumeClaim               Normal 
    FailedBinding          persistentvolume-controller          no persistent volumes available for this claim and no storage class is set
 ```
+# 打印当前session的token
+```bash
+[root@ose0 ~]# oc whoami -t 
+rpRDWgXj0n1HHj7bNPjvavh_WzoDbU1v0_ETWt1y620
+[root@ose0 ~]# 
+[root@ose0 ~]# oc help whoami
+Show information about the current session 
+
+The default options for this command will return the currently authenticated user name or an empty string.  Other flags
+support returning the currently used token or the user context.
+
+Usage:
+  oc whoami [options]
+
+Options:
+  -c, --show-context=false: Print the current user context name
+      --show-server=false: If true, print the current server's REST API URL
+  -t, --show-token=false: Print the token the current session is using. This will return an error if you are using a
+different form of authentication.
+
+Use "oc options" for a list of global command-line options (applies to all commands).
+```
